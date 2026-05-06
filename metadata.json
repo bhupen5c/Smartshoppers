@@ -1,0 +1,6 @@
+{
+  "name": "ShopSage",
+  "description": "A strategic shopping companion that optimizes your shopping list into personalized plans for value, speed, and discovery.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
